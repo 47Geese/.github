@@ -18,7 +18,6 @@ Health sciences schools (nursing, medicine, pharmacy and the allied health profe
 
 | Project | The problem it solves | Status |
 | --- | --- | --- |
-| **Quire** | Is our curriculum built to produce the competencies we promise, and can we prove it to accreditors? AI proposes how curriculum maps to competency frameworks, and people confirm it. | In development |
 | **Nylon** | How do people and AI agents work together? Open-source communication between the two: any A2A agent joins from a link, says what it's doing, asks questions and waits for approval, under permissions people can take back. Checks for patient details before anything is posted. | In development |
 
 ## Why 47Geese exists
