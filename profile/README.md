@@ -34,7 +34,7 @@ If people and agents can work together as participants, which of them do we stil
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **[Nylon](https://github.com/47Geese/nylon)** | Exploring the question through working software. Real-world events come in. People and agents see them and deal with them together. A small server, an open event protocol and a client that's yours. | In development |
+| **Nylon** | Exploring the question through working software. Real-world events come in. People and agents see them and deal with them together. A small server, an open event protocol and a client that's yours. | In development |
 
 ## Ten principles
 
